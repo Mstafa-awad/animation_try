@@ -1,5 +1,10 @@
 # Handoff: text-to-animation studio
 
+> **Update 2026-12-29:** the video-model choice below is superseded. FastWan2.2-TI2V-5B is
+> text-to-video only (its maintainers confirm it ignores the input image). Use the original
+> `Wan-AI/Wan2.2-TI2V-5B` (Apache 2.0) through the LightX2V engine instead; see
+> `reports/Fast local video models 8GB.md` for the setup, speed estimates and alternatives.
+
 This file carries the decisions from the cloud research session so a session on the
 developer's own computer can continue. Full background is in
 `reports/Text to animation research history.md` and `research_notes/`.
